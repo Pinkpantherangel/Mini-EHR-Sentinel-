@@ -32,9 +32,11 @@ The project combines rule-based detection in Microsoft Excel with AI-assisted se
 
 ### Security Dashboard
 Displays access activity metrics, review status, and access action summaries.
+![Mini EHR Sentinel Dashboard](Screenshots/Mini_EHR_Sentinel_Dashboard.png)
 
 ### Access Logs
 Shows synthetic employee access events, results, review flags, and reasons for review.
+![Mini EHR Sentinel Access Logs](Screenshots/Mini_EHR_Sentinel_Access_Logs.png)
 
 ## Cybersecurity Concepts
 - Healthcare data privacy
